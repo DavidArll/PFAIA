@@ -1,10 +1,68 @@
+# ===================================================
+# Dependencias del Backend / Backend Dependencies
+# ===================================================
+
+# Framework web rápido (para construir APIs con Python 3.7+)
+# Fast web framework (for building APIs with Python 3.7+)
 fastapi>=0.95.0
+
+# Servidor ASGI para ejecutar aplicaciones Python asíncronas
+# ASGI server for running Python async applications
 uvicorn>=0.21.0
+
+# ORM moderno basado en SQLAlchemy y Pydantic
+# Modern ORM based on SQLAlchemy and Pydantic
 sqlmodel>=0.0.8
+
+# Implementación de JWT (JSON Web Tokens) para autenticación
+# JWT (JSON Web Tokens) implementation for authentication
 python-jose[cryptography]>=3.3.0
+
+# Biblioteca para el hash de contraseñas
+# Library for password hashing
 passlib[bcrypt]>=1.7.4
+
+# Manejo de datos de formularios y archivos subidos
+# Handling of form data and file uploads
 python-multipart>=0.0.6
+
+# Carga variables de entorno desde archivos .env
+# Load environment variables from .env files
 python-dotenv>=1.0.0
+
+# Herramienta de migración de base de datos
+# Database migration tool
 alembic>=1.10.3
+
+# Validación de datos y configuración mediante anotaciones de tipo
+# Data validation and settings management using Python type annotations
 pydantic[email]>=1.10.7
+
+# Utilidades para trabajar con fechas y horas
+# Date and time utilities
 python-dateutil>=2.8.2
+
+# ===================================================
+# Dependencias de desarrollo / Development Dependencies
+# ===================================================
+# Nota: Estas dependencias son opcionales y solo se necesitan para desarrollo
+# Note: These dependencies are optional and only needed for development
+
+# pytest>=7.0.0           # Framework de pruebas / Testing framework
+# pytest-cov>=3.0.0       # Cobertura de código / Code coverage
+# black>=22.0.0           # Formateador de código / Code formatter
+# isort>=5.10.0           # Ordenador de importaciones / Import sorter
+# mypy>=0.991             # Verificador de tipos estáticos / Static type checker
+# flake8>=6.0.0           # Linter / Linter
+# autoflake>=2.0.0         # Elimina importaciones no utilizadas / Removes unused imports
+
+# ===================================================
+# Instalación / Installation
+# ===================================================
+# Para instalar todas las dependencias, ejecuta:
+# To install all dependencies, run:
+# pip install -r requirements.txt
+#
+# Para desarrollo, instala también las dependencias de desarrollo:
+# For development, also install development dependencies:
+# pip install -r requirements-dev.txt
